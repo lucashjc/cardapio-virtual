@@ -78,12 +78,12 @@ body {
 .item {
   display: flex;
   gap: 14px;
-  background: #fff;
+  background: #fbf5df;
   border-radius: 12px;
   padding: 14px;
   margin-bottom: 16px;
   box-shadow: 0 2px 8px rgba(196, 62, 106, 0.08);
-  border: 1px solid #f5e6eb;
+  border: 1px solid #fbf5df;
 }
 
 .item img {
