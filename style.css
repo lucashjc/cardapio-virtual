@@ -1,0 +1,247 @@
+/* Reset e Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #b0eebe;
+  color: #333;
+  line-height: 1.6;
+  padding-bottom: 90px;
+}
+
+/* google fonts */
+
+
+
+
+/* Header com Logo */
+.header {
+  background: linear-gradient(135deg, #ffffff, #fefffe);
+  color: #13842b;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.logo-img {
+  max-width: 100px;
+  width: 100%;
+  height: auto;
+}
+
+.logo-texto {
+  font-size: clamp(24px, 6vw, 32px);
+  margin: 0;
+  font-weight: 700;
+}
+
+.header p {
+  font-size: clamp(14px, 3.5vw, 16px);
+  opacity: 0.95;
+  margin-top: 8px;
+  padding: 0 10px;
+}
+
+/* Container principal */
+.container {
+  max-width: 800px;
+  width: 100%;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Categorias */
+.categoria {
+  margin-bottom: 40px;
+}
+
+.categoria h2 {
+  color: #13842b;
+  font-size: clamp(20px, 5vw, 24px);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #67e783;
+}
+
+/* Item do cardápio */
+.item {
+  display: flex;
+  gap: 14px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(196, 62, 106, 0.08);
+  border: 1px solid #f5e6eb;
+}
+
+.item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0; /* evita estouro de texto */
+}
+
+.item-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.item-nome {
+  font-weight: 600;
+  font-size: clamp(16px, 4vw, 18px);
+  color: #2d2d2d;
+}
+
+.item-preco {
+  font-weight: 700;
+  color: #13842b;
+  white-space: nowrap;
+  font-size: clamp(15px, 4vw, 16px);
+}
+
+.item-desc {
+  font-size: 14px;
+  color: #666;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #67e783;
+  color: #13842b;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Aviso */
+.aviso {
+  background: #fff3cd;
+  border: 1px solid #ffe69c;
+  color: #664d03;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 24px 0;
+  font-size: 15px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+/* botao redes sociais*/
+.logo-social {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 18px;
+  line-height: 1.8;
+  transition: transform 0.2s ease;
+}
+
+.logo-social:active {
+  transform: scale(0.98);
+}
+
+.logo-social:hover {
+  transform: scale(1.05);
+}
+
+/* Botão WhatsApp fixo */
+.btn-pedido {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  left: 16px;
+  background: #25d366;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+  transition: transform 0.2s ease;
+  font-size: 16px;
+}
+
+.btn-pedido:active {
+  transform: scale(0.98);
+}
+
+/* Tablet e Desktop */
+@media (min-width: 601px) {
+  .item {
+    padding: 16px;
+  }
+
+  .item img {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .btn-pedido {
+    left: auto;
+    right: 20px;
+    bottom: 20px;
+  }
+  
+  .btn-pedido:hover {
+    transform: scale(1.05);
+  }
+}
+
+/* Celular pequeno */
+@media (max-width: 400px) {
+  .item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .item img {
+    width: 100%;
+    max-width: 220px;
+    height: 160px;
+  }
+
+  .item-topo {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+}
